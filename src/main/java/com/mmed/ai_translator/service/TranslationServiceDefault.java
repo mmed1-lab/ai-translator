@@ -4,11 +4,11 @@ import org.springframework.ai.chat.client.ChatClient;
 import org.springframework.stereotype.Service;
 
 @Service
-public class TranslationServiceOllama implements TranslationService {
+public class TranslationServiceDefault implements TranslationService {
 
     private final ChatClient chatClient;
 
-    public TranslationServiceOllama(ChatClient.Builder builder) {
+    public TranslationServiceDefault(ChatClient.Builder builder) {
         this.chatClient = builder
                 .defaultSystem("""
                 You are a translator to Moroccan Darija (الدارجة المغربية).
